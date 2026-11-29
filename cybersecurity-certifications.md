@@ -28,3 +28,27 @@ Here I have displayed all the certificates I have achieved on my journey as a cy
 * Grade Achieved: 84.95%
 * Verification Link: [Verify Credential on Coursera](https://coursera.org/share/c43f7296e3992e0c79b9ca8d1a4117c2)
 * Key Skills Covered: Network Protocols, Network Architecture, General Networking, Computer Networking, Network Security, Security Controls, Hardening,Virtual Private Networks (VPN), Cloud Computing, TCP/IP, Firewall, Cloud Infrastructure
+
+
+
+
+## 4.  Cyber Security Training Program — Skillairo (in association with Agnitraya XI, IIM Kashipur)
+<img width="828" height="622" alt="IMG_3150" src="https://github.com/user-attachments/assets/8ebad217-b137-46da-a431-0c8ea86f02cb" />
+
+* Duration: December 13, 2025 – January 12, 2026
+* Certificate Number: `SA00TCS00880`
+* Key Skills Covered: Foundational cybersecurity concepts, vulnerability awareness, and practical hands-on training.
+
+
+
+
+
+## 5.  Cyber Job Simulation — Deloitte
+<img width="776" height="575" alt="PHOTO-2026-11-29-16-50-40" src="https://github.com/user-attachments/assets/8b52c089-b07a-4380-a3c5-619251f826c0" />
+
+
+* Completed: March 26, 2026
+* Enrolment Verification Code: `nJX3ojZDawfhGjaGA`
+* User Verification Code: `69c4d0afe48340f4ec0e1658`
+* Key Skills Covered: Practical cybersecurity analyst tasks, threat investigation, and security operations workflow.
+
