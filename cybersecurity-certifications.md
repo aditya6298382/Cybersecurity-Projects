@@ -17,3 +17,14 @@ Here I have displayed all the certificates I have achieved on my journey as a cy
 * Grade Achieved: 92.87%
 * Verification Link: [Verify Credential on Coursera](https://coursera.org/share/529f2f586023e37581f4425c0985c229)
 * Key Skills Covered: Risk Mitigation, Open Web Application Security Project (OWASP), Security Controls, Cyber Risk, Risk Analysis, Auditing, Threat Management, Incident Response, Security Information and Event Management (SIEM), Cybersecurity, Risk Management, Vulnerability Management
+
+
+## 3. Foundations of Cybersecurity — google (coursera)
+
+<img width="2478" height="1049" alt="Screenshot 2026-11-29 at 5 55 46 PM" src="https://github.com/user-attachments/assets/dd6ea709-1599-41c5-9f0b-3122511fed87" />
+
+
+* Completed: MApril 12, 2026
+* Grade Achieved: 84.95%
+* Verification Link: [Verify Credential on Coursera](https://coursera.org/share/c43f7296e3992e0c79b9ca8d1a4117c2)
+* Key Skills Covered: Network Protocols, Network Architecture, General Networking, Computer Networking, Network Security, Security Controls, Hardening,Virtual Private Networks (VPN), Cloud Computing, TCP/IP, Firewall, Cloud Infrastructure
