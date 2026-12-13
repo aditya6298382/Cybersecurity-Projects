@@ -12,3 +12,4 @@ Coming from a **Clinical Psychology** background, I approach cybersecurity with 
 * **[Linux Security Portfolio](linux-portfolio.md):** Command-line investigations, file system navigation, and Kali Linux labs.
 * **[Google Coursera Labs](google-coursera-labs.md):** Hands-on coursework, incident reports, and security assessments.
 * **[Cybersecurity Certifications](cybersecurity-certifications.md):** Verified credentials from Google (Coursera), Deloitte, and Skillairo.
+* **[tryhackme labs](tryhackme-labs.md):** Explore hands on experience on virtual labs, running commands and exploring cybersecurity tools.
